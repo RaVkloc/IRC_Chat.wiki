@@ -9,7 +9,7 @@ Header contains key-value data:
 Body depends on required action and contains key-value fiels separated by single delimeter.
 
 Server have to serve following action (parameters in brackets are filds required in body for properly execute action):
-1. login (Login, Password)
+1. [login](https://github.com/RaVkloc/IRC_Chat/wiki/Action-login) (Login, Password)
 2. register (Login, Password)
 3. create_room (RoomName)
 4. join_room (RoomName)
