@@ -72,13 +72,14 @@ Server: `ConLen:25\0Action:7\0\0UsersList:test\0Status:OK\0`
 Client: `ConLen:14\0Action:8\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0Message:Hello\0`
 
 Server: `ConLen:10\0Action:8\0\0Status:OK\0`
+10.
+Server: `ConLen:51\0Action:10\0\0Message:Hello\0User:test\0TimeStamp:1592496311.32097\0`
 
 9.
 Client: `ConLen:0\0Action:9\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0`
 
 Server: `ConLen:10\0Action:9\0\0Status:OK\0`
 
-10.
-Server: `ConLen:51\0Action:10\0\0Message:Hello\0User:test\0TimeStamp:1592496311.32097\0`
+
 
 
