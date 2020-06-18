@@ -33,7 +33,52 @@ and other requested by user params. In response, header has always the same acti
 
 ## Example
 
+1.
+Client: `ConLen:29\0Action:1\0\0Login:test\0Password:testtest\0`
 
+Server: `ConLen:53\0Action:1\0\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0Status:OK\0`
 
+2.
+Client: `ConLen:46\0Action:2\0\0Login:registerExample\0Password:exampleexample\0`
+
+Server: `ConLen:10\0Action:2\0\0Status:OK\0`
+
+3.
+Client: `ConLen:18\0Action:3\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0RoomName:new room\0`
+
+Server: `ConLen:10\0Action:3\0\0Status:OK\0`
+
+4.
+Client: `ConLen:18\0Action:4\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0RoomName:new room\0`
+
+Server: `ConLen:28\0Action:4\0\0RoomName:new room\0Status:OK\0`
+
+5.
+Client: `ConLen:0\0Action:5\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0`
+
+Server: `ConLen:24\0Action:5\0\0RoomsList:abc\0Status:OK\0`
+
+6.
+Client: `ConLen:0\0Action:6\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0`
+
+Server: `ConLen:10\0Action:6\0\0Status:OK\0`
+
+7.
+Client: `ConLen:0\0Action:7\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0`
+
+Server: `ConLen:25\0Action:7\0\0UsersList:test\0Status:OK\0`
+
+8.
+Client: `ConLen:14\0Action:8\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0Message:Hello\0`
+
+Server: `ConLen:10\0Action:8\0\0Status:OK\0`
+
+9.
+Client: `ConLen:0\0Action:9\0Token:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0`
+
+Server: `ConLen:10\0Action:9\0\0Status:OK\0`
+
+10.
+Server: `ConLen:51\0Action:10\0\0Message:Hello\0User:test\0TimeStamp:1592496311.32097\0`
 
 
