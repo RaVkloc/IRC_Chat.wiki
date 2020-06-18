@@ -16,7 +16,7 @@ Server have to serve following action (parameters in brackets are filds required
 5. [list_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-list_rooms) ()
 6. [leave_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-leave_room) ()
 7. [list_user ](https://github.com/RaVkloc/IRC_Chat/wiki/Action-list_users)()
-8. [send_message](https://github.com/RaVkloc/IRC_Chat/wiki/Action-send_message) (Message)
+8/10. [send_message](https://github.com/RaVkloc/IRC_Chat/wiki/Action-send_message) (Message)
 9. [logout ](https://github.com/RaVkloc/IRC_Chat/wiki/Action-logout)()
 
 Number in list is number action sending to server. Action 3-9 can be called only after **authentication**.
