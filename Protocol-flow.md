@@ -10,14 +10,14 @@ Body depends on required action and contains key-value fiels separated by single
 
 Server have to serve following action (parameters in brackets are filds required in body for properly execute action):
 1. [login](https://github.com/RaVkloc/IRC_Chat/wiki/Action-login) (Login, Password)
-2. register (Login, Password)
-3. create_room (RoomName)
-4. join_room (RoomName)
-5. list_room ()
-6. leave_room ()
-7. list_user ()
-8. send_message (Message)
-9. logout ()
+2. [register](https://github.com/RaVkloc/IRC_Chat/wiki/Action-register) (Login, Password)
+3. [create_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-create_room) (RoomName)
+4. [join_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-join_room) (RoomName)
+5. [list_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-list_rooms) ()
+6. [leave_room](https://github.com/RaVkloc/IRC_Chat/wiki/Action-leave_room) ()
+7. [list_user ](https://github.com/RaVkloc/IRC_Chat/wiki/Action-list_users)()
+8. [send_message](https://github.com/RaVkloc/IRC_Chat/wiki/Action-send_message) (Message)
+9. [logout ](https://github.com/RaVkloc/IRC_Chat/wiki/Action-logout)()
 
 Number in list is number action sending to server. Action 3-9 can be called only after **authentication**.
 
