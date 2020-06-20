@@ -1,1 +1,1 @@
-GUI Client
+![Login widget](https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/login.png)GUI Client
