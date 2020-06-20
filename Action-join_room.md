@@ -4,7 +4,7 @@ Client send request as following:
 
 > **ConLen**:18\0**Action**:4\0**Token**:8f9826ff-c2ff-4d4a-849b-e1461eb48f29\0\0**RoomName**:new room\0
 
-Requirements: Exiting room name and valid token.
+Requirements: Existing room name and valid token.
 
 ## Server
 Success response:
