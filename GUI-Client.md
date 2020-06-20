@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/login.png" alt="Login widget"/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/master/images/login.png" alt="Login widget"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/dashboard.png" alt="Dashboard"/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/master/images/dashboard.png" alt="Dashboard"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/users_list.png" alt="List of users available in the room"/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/master/images/users_list.png" alt="List of users available in the room"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/conversation.png" alt="Example conversation"/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/master/images/conversation.png" alt="Example conversation"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/quit.png" alt="Quit"/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/master/images/quit.png" alt="Quit"/>
 </p>
