@@ -18,4 +18,5 @@ Error responses:
 > `ConLen:21\0Action:7\0\0Status:Invalid token\0`
 After sending server processing message and send to all users in room.
 Receive message:
+
  > `ConLen:26\0Action:10\0\0Status:OK.\0**Message**:Example message`
