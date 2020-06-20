@@ -16,6 +16,7 @@ Error responses:
 > `ConLen:26\0Action:7\0\0Status:No room is active.\0`
 
 > `ConLen:21\0Action:7\0\0Status:Invalid token\0`
+
 After sending server processing message and send to all users in room.
 Receive message:
 
