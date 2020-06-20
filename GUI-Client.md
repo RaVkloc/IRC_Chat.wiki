@@ -1,9 +1,6 @@
-![Login widget](https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/login.png)
-
 <p align="center">
-  <img src="" alt=""/>
+  <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/login.png" alt="Login widget"/>
 </p>
-
 
 <p align="center">
   <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/dashboard.png" alt="Dashboard"/>
@@ -17,8 +14,6 @@
   <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/conversation.png" alt="Example conversation"/>
 </p>
 
-
 <p align="center">
   <img src="https://github.com/RaVkloc/IRC_Chat/blob/feature/wiki/images/quit.png" alt="Quit"/>
 </p>
-
